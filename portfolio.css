@@ -1,0 +1,150 @@
+﻿.portfolio-page {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.portfolio-intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+    .portfolio-intro h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+    }
+
+    .portfolio-intro p {
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+.folders {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.folder-card {
+    background-color: #fffaf2;
+    border-radius: 25px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+    .folder-card:hover {
+        transform: translateY(-8px);
+    }
+
+    .folder-card img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .folder-card h2 {
+        padding: 22px;
+        margin: 0;
+        font-size: 24px;
+        text-align: center;
+    }
+
+/* Окно галереи */
+
+.gallery-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(245, 240, 230, 0.95);
+    z-index: 1000;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+    .gallery-overlay.active {
+        display: block;
+    }
+
+.back-button {
+    border: none;
+    background-color: #efe3d0;
+    color: #2b2b2b;
+    padding: 14px 24px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+    .back-button:hover {
+        background-color: #e8d8c3;
+    }
+
+.gallery-window {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: rgba(255, 250, 242, 0.9);
+    border-radius: 30px;
+    padding: 35px;
+}
+
+    .gallery-window h2 {
+        text-align: center;
+        font-size: 34px;
+        margin-bottom: 30px;
+    }
+
+/* Вместо бесконечной ленты — нормальная сетка */
+
+.photo-marquee {
+    width: 100%;
+    overflow: visible;
+}
+
+.photo-track {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+    animation: none;
+}
+
+    .photo-track img {
+        width: 100%;
+        height: 360px;
+        object-fit: cover;
+        border-radius: 25px;
+        display: block;
+    }
+@media (max-width: 768px) {
+    .folders {
+        grid-template-columns: 1fr;
+    }
+
+    .folder-card img {
+        height: 260px;
+    }
+
+    .gallery-overlay {
+        padding: 20px;
+    }
+
+    .gallery-window {
+        padding: 22px;
+    }
+
+        .gallery-window h2 {
+            font-size: 28px;
+        }
+
+    .photo-track {
+        grid-template-columns: 1fr;
+    }
+
+        .photo-track img {
+            height: auto;
+        }
+}

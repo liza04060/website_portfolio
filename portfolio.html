@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфолио</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./portfolio.css">
+    <link rel="stylesheet" href="./fonts.css">
+</head>
+<body>
+    <div class="mainContainer">
+        <div class="header">
+            <div class="links">
+                <a href="index.html">Главная</a>
+                <a href="about.html">Обо мне</a>
+                <a href="portfolio.html">Портфолио</a>
+                <a href="services.html">Услуги</a>
+            </div>
+        </div>
+        <main class="portfolio-page">
+            <section class="portfolio-intro">
+                <h1>Портфолио</h1>
+                <p>Здесь вы можете посмотреть мои работы по разным направлениям.</p>
+            </section>
+
+            <section class="folders">
+
+                <div class="folder-card" onclick="openGallery('portrait')">
+                    <img src="images/p1.jpg" alt="Портретная съемка">
+                    <h2>Портретная съемка</h2>
+                </div>
+
+                <div class="folder-card" onclick="openGallery('creative')">
+                    <img src="images/w1.jpg" alt="Свадебная сьемка">
+                    <h2>Свадебная сьемка</h2>
+                </div>
+
+                <div class="folder-card" onclick="openGallery('wedding')">
+                    <img src="images/d1.jpg" alt="Дружеская сьемка">
+                    <h2>Дружеская сьемка</h2>
+                </div>
+
+                <div class="folder-card" onclick="openGallery('reportage')">
+                    <img src="images/r1.jpg" alt="Сьемка на улице">
+                    <h2>Сьемка на улице</h2>
+                </div>
+
+            </section>
+        </main>
+
+        <div class="gallery-overlay" id="galleryOverlay">
+            <button class="back-button" onclick="closeGallery()">← Назад</button>
+
+            <div class="gallery-window">
+                <h2 id="galleryTitle">Портфолио</h2>
+
+                <div class="photo-marquee">
+                    <div class="photo-track" id="photoTrack"></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>@ Порфтолио 2026</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

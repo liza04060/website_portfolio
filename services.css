@@ -1,0 +1,118 @@
+﻿.price-page {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.price-intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+    .price-intro h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+    }
+
+    .price-intro p {
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+.price-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.service-item {
+    background-color: #fffaf2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.service-title {
+    width: 100%;
+    padding: 25px 30px;
+    border: none;
+    background-color: #efe3d0;
+    color: #2b2b2b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+
+    .service-title:hover {
+        background-color: #e8d8c3;
+    }
+
+.service-price {
+    font-size: 18px;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+.service-description {
+    display: none;
+    padding: 30px;
+}
+
+.service-item.active .service-description {
+    display: block;
+}
+
+.service-description p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.service-description ul {
+    margin-bottom: 20px;
+    padding-left: 22px;
+}
+
+.service-description li {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+    .price-page {
+        margin: 40px auto;
+    }
+
+    .price-intro h1 {
+        font-size: 34px;
+    }
+
+    .price-intro p {
+        font-size: 18px;
+    }
+
+    .service-title {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+        font-size: 20px;
+    }
+
+    .service-price {
+        font-size: 17px;
+    }
+
+    .service-description {
+        padding: 22px;
+    }
+
+        .service-description p,
+        .service-description li {
+            font-size: 16px;
+        }
+}
